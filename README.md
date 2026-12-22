@@ -1,6 +1,10 @@
 # cloud-modules
 
-![Maintained Label](https://img.shields.io/badge/Maintained-Yes-brightgreen?style=for-the-badge)
+![Maintained Label](https://img.shields.io/badge/Maintained-No-red?style=for-the-badge)
+![Deprecated Label](https://img.shields.io/badge/Deprecated-Yes-lightgray?style=for-the-badge)
+![Archived Label](https://img.shields.io/badge/Archived-Yes-lightgray?style=for-the-badge)
+
+> ⚠️ Code moved to [global-aws-infrastructure](https://github.com/AJarombek/global-aws-infrastructure) and [saints-xctf](https://github.com/AJarombek/saints-xctf)
 
 > Formerly *terraform-modules*
 
